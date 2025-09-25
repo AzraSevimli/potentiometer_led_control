@@ -7,7 +7,7 @@ and the LEDs turn ON based on the following value ranges:
 - **301 – 600:** Yellow LED ON  
 - **601 – 900:** Green LED ON  
 - **901 – 1023** All LEDs ON
-Simulated in Tinkercad, designed in Fritzing, and tested in a physical environment.
+Simulated in Fritzing and Tinkercad and tested in a physical environment.
 
 ----------------------------------------------------------------------------------------------------------------------------------
 
